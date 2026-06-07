@@ -5,24 +5,51 @@ const Registration = () => {
   return (
     <div className="register-container">
 
-      {/* Snowfall */}
-      <div className="snow"></div>
-      <div className="snow"></div>
-      <div className="snow"></div>
+      {/* Snowflakes */}
+      <div className="snowflake">❄</div>
+      <div className="snowflake">❄</div>
+      <div className="snowflake">❄</div>
+      <div className="snowflake">❄</div>
+      <div className="snowflake">❄</div>
+      <div className="snowflake">❄</div>
+      <div className="snowflake">❄</div>
+      <div className="snowflake">❄</div>
 
-      {/* Registration Box */}
+      {/* Registration Card */}
       <div className="register-box">
-        <h2>Register</h2>
+        <h2>Create Account</h2>
 
-        <input type="text" placeholder="Enter Full Name" />
+        <form>
+          <input
+            type="text"
+            placeholder="Enter Full Name"
+            required
+          />
 
-        <input type="email" placeholder="Enter Email" />
+          <input
+            type="email"
+            placeholder="Enter Email"
+            required
+          />
 
-        <input type="password" placeholder="Create Password" />
+          <input
+            type="password"
+            placeholder="Create Password"
+            required
+          />
 
-        <input type="password" placeholder="Confirm Password" />
+          <input
+            type="password"
+            placeholder="Confirm Password"
+            required
+          />
 
-        <button>Register</button>
+          <button type="submit">Register</button>
+        </form>
+
+        <p className="login-link">
+          Already have an account? <span>Login</span>
+        </p>
       </div>
     </div>
   );

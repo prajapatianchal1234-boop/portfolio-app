@@ -22,7 +22,7 @@ const Footer = () => {
         {/* Social Links */}
         <div className="footer-socials">
           <a 
-            href="https://www.linkedin.com/in/AnchalPrajapati" 
+            href="https://www.linkedin.com/in/anchal-prajapati-313372315" 
             target="_blank" 
             rel="noopener noreferrer"
           >
